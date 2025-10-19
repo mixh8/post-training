@@ -1,0 +1,18 @@
+[
+  {
+    "instruction": "Explain what machine learning is",
+    "input": "",
+    "output": "Machine learning is a subset of artificial intelligence that enables computers to learn from data without being explicitly programmed. It involves training algorithms on datasets to recognize patterns and make predictions or decisions."
+  },
+  {
+    "instruction": "Summarize this text",
+    "input": "Artificial intelligence has transformed many industries including healthcare, finance, and transportation. Machine learning algorithms can now diagnose diseases, detect fraud, and power self-driving cars.",
+    "output": "AI has revolutionized healthcare, finance, and transportation through applications like disease diagnosis, fraud detection, and autonomous vehicles."
+  },
+  {
+    "instruction": "Write a haiku about programming",
+    "input": "",
+    "output": "Code flows like water\nBugs hide in the silent night\nDebug brings the dawn"
+  }
+]
+
